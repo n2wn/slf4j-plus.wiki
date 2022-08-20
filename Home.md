@@ -54,7 +54,7 @@ To make use of the features ALogger offers in an Eclipse RCP application it can 
 To enable the logging to the Eclipse Error log view, you need to include the following bundles in the configuration of your application:
 
 * `de.fhg.igd.slf4jplus` (the SLF4J Plus logging API)
-* `de.fhg.igd.slf4jplus.logback` (publishes a logging service as OSGi servive)
+* `de.fhg.igd.slf4jplus.logback` (publishes a logging service as OSGi service)
 * `de.fhg.igd.slf4jplus.logback.appender` (implements a Logback appender to publish messages to the services, this is a fragment to Logback)
 * `de.fhg.igd.slf4jplus.logback.observer` (Base classes for log message observers to be registered on the logging service)
 * `de.fhg.igd.slf4jplus.ui.errorlog` with autoStart = true (Log observer that forwards log groups and messages to the Error Log view)
